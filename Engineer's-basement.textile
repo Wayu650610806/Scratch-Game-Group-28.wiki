@@ -17,6 +17,6 @@ You have 100 sanity if you're hitted by ghost you will lost 10 sanity.
 <img width="541" alt="Screenshot 2022-09-27 203600" src="https://user-images.githubusercontent.com/110961218/192541232-192d9786-f102-4520-b660-a6f42fb1a105.png">
 
 โดยสามารถเลือกระดับความยากได้ ตั้งแต่ easy, normal, hard, very hard ยิ่งระดับความยากมากเท่าไหร่ จำนวนผีในเกมก็จะมากขึ้นตามไปด้วย
-You can choose game's level [easy, normal, hard, very hard] 
+You can choose difficulty [easy, normal, hard, very hard] 
 
 <img width="536" alt="Screenshot 2022-09-25 165846" src="https://user-images.githubusercontent.com/110961218/192541295-3c0cad98-8588-4071-bed5-f98a801bbdbc.png">
