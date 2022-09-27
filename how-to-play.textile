@@ -1,0 +1,18 @@
+*How to play*
+
+***
+วิธีการเล่นเกม
+# การชนะ : เก็บเกียร์ให้ครบ 10 เกียร์
+#2 การแพ้ : ค่าสติเหลือ 0
+#3 การควบคุม : WASD เพื่อเดิน ←→ เพื่อหมุนกล้อง
+#4 ไอเทมพิเศษ : แผนที่ เก็บแล้วมองเห็นแผนที่ทั้งหมดว่าเกียร์อยู่ที่ไหน 
+                น้ำยา เก็บแล้วค่าสติฟื้นคืน 10 หน่วย
+
+How to play
+# Win : Collect 10 gears
+#2 Lose : Sanity = 0
+#3 Control : WASD to walk ←→ to rotate camera
+#4 Special item : Map = If you collect it you will see map and where gears are. 
+                Potion = If you collect it you will get 10 sanity.
+<img width="436" alt="01" src="https://user-images.githubusercontent.com/110961218/192543734-57972e66-5b93-490c-a147-6ce2737ed6fc.png">
+<img width="267" alt="Screenshot 2022-09-27 204602" src="https://user-images.githubusercontent.com/110961218/192543838-d7c6eac1-64ce-48a6-b8d8-a49482cdf280.png">
