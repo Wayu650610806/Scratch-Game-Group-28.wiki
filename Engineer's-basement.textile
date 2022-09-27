@@ -1,12 +1,17 @@
 *Concept*
 
 ***
-
 Engineer’s basement เป็นเกมแนว Horror โดยมีเป้าหมายคือการเก็บเกียร์ให้ครบ10ชิ้น 
+<img width="539" alt="Screenshot 2022-09-27 203312" src="https://user-images.githubusercontent.com/110961218/192540666-5edbc214-4f42-4e7b-ba74-34a944a2cbf2.png">
+
 แต่ไม่ใช่แค่ต้องเก็บเกียร์เพียงอย่างเดียว คุณต้องคอยหลบหลีกผีที่พยายามไล่คุณไปด้วย 
 
 <img width="535" alt="Screenshot 2022-09-25 165923" src="https://user-images.githubusercontent.com/110961218/192539240-875d5277-fc2e-4372-ae60-04b295a88994.png">
+
 คุณจะมีค่าสติทั้งหมด 100  ถ้าโดนผีสัมผัส 1 ครั้ง ค่าสติจะถูกลดไป 10 หน่วย ถ้าสติเหลือ 0 ก็จะแพ้ทันที
 
+<img width="541" alt="Screenshot 2022-09-27 203600" src="https://user-images.githubusercontent.com/110961218/192541232-192d9786-f102-4520-b660-a6f42fb1a105.png">
 
 โดยสามารถเลือกระดับความยากได้ ตั้งแต่ easy normal hard very hard ยิ่งระดับความยากมากเท่าไหร่ จำนวนผีในเกมก็จะมากขึ้นตามไปด้วย
+
+<img width="536" alt="Screenshot 2022-09-25 165846" src="https://user-images.githubusercontent.com/110961218/192541295-3c0cad98-8588-4071-bed5-f98a801bbdbc.png">
